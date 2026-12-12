@@ -1,0 +1,29 @@
+{
+  "name": "Rust Lab",
+  "id": "dev.chizhang.rustlab",
+  "version": "1.0.0",
+  "build": 1,
+  "rust": ".",
+  "root": "App",
+  "appearance": "system",
+  "theme": "theme.json",
+  "window": {
+    "defaultSize": { "width": 1160, "height": 772 },
+    "minSize": { "width": 750, "height": 520 }
+  },
+  "capabilities": {
+    "windows": { "kinds": ["normal"], "max": 1 },
+    "clipboard": true,
+    "network": {
+      "http": [{
+        "host": "api.github.com",
+        "methods": ["GET"],
+        "schemes": ["https"],
+        "port": 443,
+        "paths": ["/repos/rust-lang/rust/releases"]
+      }]
+    },
+    "webview": { "hosts": [] },
+    "openUrl": { "schemes": ["https"] }
+  }
+}
